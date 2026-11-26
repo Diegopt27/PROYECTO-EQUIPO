@@ -5,3 +5,11 @@ C:\Users\CC2_PC40\Documents\SharpDevelop Projects\proyectoequipo\proyectoequipo\
 C:\Users\CC2_PC40\Documents\SharpDevelop Projects\proyectoequipo\proyectoequipo\obj\Debug\proyectoequipo.csproj.GenerateResource.Cache
 C:\Users\CC2_PC40\Documents\SharpDevelop Projects\proyectoequipo\proyectoequipo\obj\Debug\proyectoequipo.exe
 C:\Users\CC2_PC40\Documents\SharpDevelop Projects\proyectoequipo\proyectoequipo\obj\Debug\proyectoequipo.pdb
+C:\Users\CC1_PC17\PROYECTO-EQUIPO\proyectoequipo\bin\Debug\proyectoequipo.exe
+C:\Users\CC1_PC17\PROYECTO-EQUIPO\proyectoequipo\bin\Debug\proyectoequipo.pdb
+C:\Users\CC1_PC17\PROYECTO-EQUIPO\proyectoequipo\obj\Debug\proyectoequipo.csprojResolveAssemblyReference.cache
+C:\Users\CC1_PC17\PROYECTO-EQUIPO\proyectoequipo\obj\Debug\proyectoequipo.Form1.resources
+C:\Users\CC1_PC17\PROYECTO-EQUIPO\proyectoequipo\obj\Debug\proyectoequipo.MainForm.resources
+C:\Users\CC1_PC17\PROYECTO-EQUIPO\proyectoequipo\obj\Debug\proyectoequipo.csproj.GenerateResource.Cache
+C:\Users\CC1_PC17\PROYECTO-EQUIPO\proyectoequipo\obj\Debug\proyectoequipo.exe
+C:\Users\CC1_PC17\PROYECTO-EQUIPO\proyectoequipo\obj\Debug\proyectoequipo.pdb
