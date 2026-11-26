@@ -13,3 +13,12 @@ C:\Users\CC1_PC17\PROYECTO-EQUIPO\proyectoequipo\obj\Debug\proyectoequipo.MainFo
 C:\Users\CC1_PC17\PROYECTO-EQUIPO\proyectoequipo\obj\Debug\proyectoequipo.csproj.GenerateResource.Cache
 C:\Users\CC1_PC17\PROYECTO-EQUIPO\proyectoequipo\obj\Debug\proyectoequipo.exe
 C:\Users\CC1_PC17\PROYECTO-EQUIPO\proyectoequipo\obj\Debug\proyectoequipo.pdb
+C:\Users\herna\PROYECTO-EQUIPO\proyectoequipo\obj\Debug\proyectoequipo.csprojResolveAssemblyReference.cache
+C:\Users\herna\PROYECTO-EQUIPO\proyectoequipo\obj\Debug\proyectoequipo.Form1.resources
+C:\Users\herna\PROYECTO-EQUIPO\proyectoequipo\obj\Debug\proyectoequipo.Form2.resources
+C:\Users\herna\PROYECTO-EQUIPO\proyectoequipo\obj\Debug\proyectoequipo.MainForm.resources
+C:\Users\herna\PROYECTO-EQUIPO\proyectoequipo\obj\Debug\proyectoequipo.csproj.GenerateResource.Cache
+C:\Users\herna\PROYECTO-EQUIPO\proyectoequipo\obj\Debug\proyectoequipo.exe
+C:\Users\herna\PROYECTO-EQUIPO\proyectoequipo\obj\Debug\proyectoequipo.pdb
+C:\Users\herna\PROYECTO-EQUIPO\proyectoequipo\bin\Debug\proyectoequipo.exe
+C:\Users\herna\PROYECTO-EQUIPO\proyectoequipo\bin\Debug\proyectoequipo.pdb
