@@ -43,3 +43,15 @@ C:\Users\CC2_PC37\PROYECTO-EQUIPO\proyectoequipo\obj\Debug\proyectoequipo.MainFo
 C:\Users\CC2_PC37\PROYECTO-EQUIPO\proyectoequipo\obj\Debug\proyectoequipo.csproj.GenerateResource.Cache
 C:\Users\CC2_PC37\PROYECTO-EQUIPO\proyectoequipo\obj\Debug\proyectoequipo.exe
 C:\Users\CC2_PC37\PROYECTO-EQUIPO\proyectoequipo\obj\Debug\proyectoequipo.pdb
+C:\Users\CC2_PC40\PROYECTO-EQUIPO\proyectoequipo\obj\Debug\proyectoequipo.csprojResolveAssemblyReference.cache
+C:\Users\CC2_PC40\PROYECTO-EQUIPO\proyectoequipo\obj\Debug\proyectoequipo.Form1.resources
+C:\Users\CC2_PC40\PROYECTO-EQUIPO\proyectoequipo\obj\Debug\proyectoequipo.Form2.resources
+C:\Users\CC2_PC40\PROYECTO-EQUIPO\proyectoequipo\obj\Debug\proyectoequipo.Form3.resources
+C:\Users\CC2_PC40\PROYECTO-EQUIPO\proyectoequipo\obj\Debug\proyectoequipo.Form4.resources
+C:\Users\CC2_PC40\PROYECTO-EQUIPO\proyectoequipo\obj\Debug\proyectoequipo.FormMenu.resources
+C:\Users\CC2_PC40\PROYECTO-EQUIPO\proyectoequipo\obj\Debug\proyectoequipo.MainFormlogin.resources
+C:\Users\CC2_PC40\PROYECTO-EQUIPO\proyectoequipo\obj\Debug\proyectoequipo.csproj.GenerateResource.Cache
+C:\Users\CC2_PC40\PROYECTO-EQUIPO\proyectoequipo\obj\Debug\proyectoequipo.exe
+C:\Users\CC2_PC40\PROYECTO-EQUIPO\proyectoequipo\bin\Debug\proyectoequipo.exe
+C:\Users\CC2_PC40\PROYECTO-EQUIPO\proyectoequipo\bin\Debug\proyectoequipo.pdb
+C:\Users\CC2_PC40\PROYECTO-EQUIPO\proyectoequipo\obj\Debug\proyectoequipo.pdb

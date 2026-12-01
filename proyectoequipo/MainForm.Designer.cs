@@ -8,7 +8,7 @@
  */
 namespace proyectoequipo
 {
-	partial class MainForm
+	partial class MainFormlogin
 	{
 		/// <summary>
 		/// Designer variable used to keep track of non-visual components.
@@ -84,7 +84,7 @@ namespace proyectoequipo
 			this.btnIngresar.UseVisualStyleBackColor = true;
 			this.btnIngresar.Click += new System.EventHandler(this.BtnIngresarClick);
 			// 
-			// MainForm
+			// MainFormlogin
 			// 
 			this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
 			this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
@@ -94,7 +94,7 @@ namespace proyectoequipo
 			this.Controls.Add(this.lblUsuario);
 			this.Controls.Add(this.txtContraseña);
 			this.Controls.Add(this.txtUsuario);
-			this.Name = "MainForm";
+			this.Name = "MainFormlogin";
 			this.Text = "proyectoequipo";
 			this.ResumeLayout(false);
 			this.PerformLayout();

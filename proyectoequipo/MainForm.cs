@@ -16,9 +16,9 @@ namespace proyectoequipo
 	/// <summary>
 	/// Description of MainForm.
 	/// </summary>
-	public partial class MainForm : Form
+	public partial class MainFormlogin : Form
 	{
-		public MainForm()
+		public MainFormlogin()
 		{
 			//
 			// The InitializeComponent() call is required for Windows Forms designer support.
@@ -51,6 +51,15 @@ namespace proyectoequipo
 				txtContraseña.Clear(); 
 				txtUsuario.Focus(); 
 			}
+			 if (txtUsuario.Text == "admin" && txtContraseña.Text == "1234")
+			 {
+        		FormMenu menu = new FormMenu();
+        
+        		menu.FormClosed += (s, args) => this.Close();
+        
+        		menu.Show();
+        		this.Hide();
+    		}
 		}
 	}
 }

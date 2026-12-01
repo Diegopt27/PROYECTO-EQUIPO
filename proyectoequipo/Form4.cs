@@ -31,30 +31,30 @@ namespace proyectoequipo
 		
 		void Button1Click(object sender, EventArgs e)
 		{
-		listBox1.Items.Clear();
-		listBox2.Items.Clear();
+			listBox1.Items.Clear();
+			listBox2.Items.Clear();
 
-		string[] datos = textBox1.Text.Split(',');
-		int[] arreglo = new int[datos.Length];
-
-
-		for (int i = 0; i < datos.Length; i++)
-		{
-    		arreglo[i] = int.Parse(datos[i].Trim());
-		}
+			string[] datos = textBox1.Text.Split(',');
+			int[] arreglo = new int[datos.Length];
 
 
-		Array.Sort(arreglo);
-		foreach (int num in arreglo)
-		{
-    		listBox1.Items.Add(num);
-		}
+			for (int i = 0; i < datos.Length; i++)
+			{
+    			arreglo[i] = int.Parse(datos[i].Trim());
+			}
 
-		Array.Reverse(arreglo);
-		foreach (int num in arreglo)
-		{
-   			listBox2.Items.Add(num);
-		}			
+
+			Array.Sort(arreglo);
+			foreach (int num in arreglo)
+			{
+    			listBox1.Items.Add(num);
+			}
+
+			Array.Reverse(arreglo);
+			foreach (int num in arreglo)
+			{
+   				listBox2.Items.Add(num);
+			}			
 		}
 	}
 }
